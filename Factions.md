@@ -1,0 +1,1 @@
+In *Project X* there will be two playable factions: the "Scrappers" and the "Mutants". There are major differences between the factions, you can find more information on their own Wiki pages.
